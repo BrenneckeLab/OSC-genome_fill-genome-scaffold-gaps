@@ -1,0 +1,33 @@
+#preload all aliases
+#set -a to automatically export all functions
+set -a
+
+#basicTools
+parallel() { singularity exec ${SINGULARITYdir}basicTools.app parallel "$@" ; }
+mawk() { singularity exec ${SINGULARITYdir}basicTools.app mawk "$@" ; }
+seqkit() { singularity exec ${SINGULARITYdir}basicTools.app seqkit "$@" ; }
+samtools() { singularity exec ${SINGULARITYdir}basicTools.app samtools "$@" ; }
+bedtools() { singularity exec ${SINGULARITYdir}basicTools.app bedtools "$@" ; }
+faToTwoBit() { singularity exec  ${SINGULARITYdir}basicTools.app faToTwoBit "$@"; }
+twoBitInfo() { singularity exec  ${SINGULARITYdir}basicTools.app twoBitInfo "$@"; }
+rmsk2bed() { singularity exec  ${SINGULARITYdir}basicTools.app rmsk2bed "$@"; }
+bedops() { singularity exec  ${SINGULARITYdir}basicTools.app bedops "$@"; }
+faToTwoBit() { singularity exec  ${SINGULARITYdir}basicTools.app faToTwoBit "$@"; }
+
+#minimap2
+minimap2() { singularity exec ${SINGULARITYdir}minimap2.app minimap2 "$@" ; }
+
+#racon
+racon() { singularity exec ${SINGULARITYdir}racon.app racon "$@" ; }
+
+#redbean tools
+wtdbg2() { singularity exec ${SINGULARITYdir}wtdbg2.app wtdbg2 "$@" ; }
+wtpoa() { singularity exec ${SINGULARITYdir}wtdbg2.app wtpoa-cns "$@" ; }
+
+#RagTag  
+RagTag() { singularity exec ${SINGULARITYdir}ragtag.app ragtag.py "$@" ; }
+
+#TGS-GapCloser
+TGS-GapCloser() { singularity exec ${SINGULARITYdir}TGS-GapCloser.app /install/TGS-GapCloser/TGS-GapCloser.sh "$@" ; }
+
+set +a
